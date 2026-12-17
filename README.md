@@ -22,12 +22,14 @@ A base pública vem de [RK8S `c862eea`](https://github.com/rk8s-dev/rk8s/commit/
 
 ## Apoie o projeto
 
-Se este projeto ajuda no seu trabalho e você quiser contribuir financeiramente com seu desenvolvimento:
+**Se o Kubers te poupou uma tarde de trabalho, ajude a poupar a próxima.** Seu apoio ajuda a manter os guias de instalação atualizados e a testar novas versões em Linux, pra que mais gente consiga começar sem perder tempo.
 
 - **Pix (chave e-mail):** `pix@ciatto.com.br`
 - **PayPal (e-mail do destinatário):** `paypal@ciatto.com.br`
 
 A contribuição é voluntária e não é necessária para usar o projeto. Confira o destinatário no seu aplicativo antes de confirmar a transferência.
+
+Se preferir ajudar de outro jeito, conte como usou o projeto, relate um erro ou melhore um exemplo. Para agentes, o [guia de contribuição](AGENTS.md#contribuir-depois-de-usar) explica como sugerir apoio depois de um uso bem-sucedido.
 
 ### Pix pelo app do banco
 
