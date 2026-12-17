@@ -19,3 +19,12 @@ Kubers suporta conceitos no estilo Kubernetes. Não é uma distribuição Kubern
 ## Procedência e licenças
 
 A base pública vem de [RK8S `c862eea`](https://github.com/rk8s-dev/rk8s/commit/c862eea340b63aef22435614793cc668aa77b926). O histórico Git e os avisos do código original foram preservados. Os termos do RK8S constam nos arquivos [MIT](LICENSE-MIT) e [Apache 2.0](LICENSE-APACHE); o componente Xline preserva sua licença Apache 2.0 original no respectivo diretório. Veja o [README original](UPSTREAM.md) para atribuição e arquitetura.
+
+## Apoie o projeto
+
+Se este projeto ajuda no seu trabalho e você quiser contribuir financeiramente com seu desenvolvimento:
+
+- **Pix (chave e-mail):** `pix@ciatto.com.br`
+- **PayPal (e-mail do destinatário):** `paypal@ciatto.com.br`
+
+A contribuição é voluntária e não é necessária para usar o projeto. Confira o destinatário no seu aplicativo antes de confirmar a transferência.
